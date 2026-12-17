@@ -7,15 +7,15 @@ This project implements a Date of Birth (DOB) Sequence Detector using a Finite S
 Design a sequence detector that detects a specific Date of Birth (DOB) pattern from a random input bitstream using an FSM.
 The month is represented using 4 bits because there are 12 months in a year, and the day is represented using 5 bits because the maximum number of days in a month is 31.
 - Month: April = 4 = `0100`
-- Day: 18 = `10010`
-- Combined DOB Pattern: `010010010`
+- Day: 18 = `11100`
+- Combined DOB Pattern: `010011100`
 
 3. Design Specifications
 - Design Language: Verilog HDL
 - Design Tool: Xilinx Vivado
 - Design Methodology: Finite State Machine (FSM)
 - Input: Serial data bitstream
-- Target Pattern: `010010010`
+- Target Pattern: `010011100`
 - Output: Pattern detection indicator
 
 4. Working Principle
@@ -39,7 +39,7 @@ The simulation waveform is used to observe:
 - Pattern detection output
 
 7. Expected Output
-When the input bitstream contains the sequence `010010010`, the detector should generate a detection signal.
+When the input bitstream contains the sequence `010011100`, the detector should generate a detection signal.
 
 8. Conclusion
 The DOB Pattern Detector demonstrates the implementation of a sequence detector using an FSM in Verilog HDL. The design detects a predefined 9-bit birthday pattern from a random input bitstream and verifies its operation through simulation in Xilinx Vivado.
